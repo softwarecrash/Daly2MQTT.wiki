@@ -1,4 +1,5 @@
 for manipulating the BMS use the following DataPoints
+for iobroker and ohter the data for this point will send once at start up to create paths in mqtt broker
 
 `/Device_Control/Pack_SOC` you can set the SOC for calibration, the value is int 0-100
 
