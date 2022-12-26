@@ -5,3 +5,5 @@ for manipulating the BMS use the following DataPoints
 `/Device_Control/Pack_DischargeFET` switch the Discharge FET, the value is true | false
 
 `/Device_Control/Pack_ChargeFET` switch the Charge FET, the value is true | false
+
+for the json variant, just manupulate the json string and send it back
