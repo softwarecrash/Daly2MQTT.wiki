@@ -5,3 +5,5 @@
 `http://DEVICE IP/set?chargefet=1 switch the charge fet on`
 
 `http://DEVICE IP/set?chargefet=0 switch the charge fet off`
+
+`http://DEVICE IP/set?soc=50 set the SOC to 50%`
