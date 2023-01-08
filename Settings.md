@@ -1,0 +1,1 @@
+when mqtt server is set to -1 it disable the mqqt function
