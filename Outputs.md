@@ -1,0 +1,6 @@
+More infos coming soon!
+
+# GPIO 12 (D6) - BMS Wakeup
+**DO NOT CONNECT PIN4 OF THE BMS DIRECTLY TO THE WEMOS!!! YOU NEED TO USE A TRANSISTOR TO SWITCH IT TO GND!!!**
+
+# GPIO 14 (D5) - Relais Output
