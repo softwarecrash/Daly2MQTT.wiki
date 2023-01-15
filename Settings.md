@@ -4,26 +4,26 @@ Work in Progress
 # Device Settings
 | Setting | Description |
 |--------------------------|---|
-| Device Name              |   |
+| Device Name              | Displayed on the Main page. Also used for the hostname in your network  |
 
 # MQTT Settings
 | Setting | Description |
 |--------------------------|---|
-| MQTT Server              |   |
-| MQTT Port                |   |
-| MQTT User                |   |
-| MQTT Password            |   |
-| MQTT Topic               |   |
-| MQTT Refresh             |   |
-| MQTT Json Style          |   |
+| MQTT Server              | IP-Address of the MQTT Broker  |
+| MQTT Port                | Port of the MQTT Broker. Default should be 1883  |
+| MQTT User                | MQTT Username, leave empty if not needed  |
+| MQTT Password            | MQTT Password, leave empty if not needed  |
+| MQTT Topic               | The topic where we should publish the data to  |
+| MQTT Refresh             | Send-Interval for the MQTT data in seconds  |
+| MQTT Json Style          | Send the data json formatted instead of the classic style  |
 
 # Output Settings
 | Setting | Description |
 |--------------------------|---|
-| Enable BMS Wakeup Output |   |
-| Enable Relais Output     |   |
-| Invert Relais Output     |   |
-| Function                 |   |
-| Comparsion               |   |
-| Value                    |   |
-| Hysteresis               |   |
+| Enable BMS Wakeup Output | Enable the external bms wakeup. Do not connect the BMS Wakeup pin directly! |
+| Enable Relais Output     | Enable the Relais output  |
+| Invert Relais Output     | Invert the output signal. Needed for some relais-breakout boards that are low-active  |
+| Function                 | The datapoint we should use to do the comparsion  |
+| Comparsion               | What kind of comparsion should be done  |
+| Value                    | The value we should compare to  |
+| Hysteresis               | The "difference" when the output should switch back to the off-state  |
