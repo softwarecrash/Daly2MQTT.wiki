@@ -7,3 +7,7 @@
 `http://DEVICE IP/set?chargefet=0 switch the charge fet off`
 
 `http://DEVICE IP/set?soc=50 set the SOC to 50%`
+
+`http://device/ IP/set?relais=1 set the output relais on`
+
+`http://device/ IP/set?relais=0 set the output relais off`
