@@ -1,6 +1,6 @@
 for manipulating the BMS use the following DataPoints
 
-`/Device_Control/Pack_SOC` you can set the SOC for calibration, the value is int 0-100
+`/Device_Control/Pack_SOC` you can set the SOC for calibration, the value is float 0.0-100.0
 
 `/Device_Control/Pack_DischargeFET` switch the Discharge FET, the value is true | false
 
