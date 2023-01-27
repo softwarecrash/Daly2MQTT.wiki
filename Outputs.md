@@ -1,3 +1,4 @@
+# Direct connection to the BMS
 #### Standard version:
 ![DALY BMS Pinout MQTT-Projekt BC327](https://user-images.githubusercontent.com/17761850/215204367-cbaa7d38-b677-4b70-877a-6d207ccfa304.png)
 #### Galvanically isolated version:
@@ -11,3 +12,7 @@
 Pin D6 of the Wemos is for the wake. Please connect according to wiring, **NEVER** connect the pin directly to the BMS!
 
 Pin D5 of the Wemos is for the relay. However, this requires a relay with driver module. **NEVER** connect a "naked" relay to the pin!
+
+# Connection via USB cable from BT dongle
+
+--- coming soon --- 
