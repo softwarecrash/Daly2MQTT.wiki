@@ -1,4 +1,7 @@
-# ## Versions starting with 2.0 and above ##
+# ## Versions starting with 2.0 and above
+Due to features planned for the future, the pin assignment must unfortunately be changed. 
+
+However, this has the advantage that with the new assignment in almost no case a transistor is still needed.
 ![coming soon](https://user-images.githubusercontent.com/17761850/219748030-10672cfb-5f86-4b67-8bd4-8cb069c75be6.png)
 ## Direct connection to the BMS
 ### WEMOS D1 Mini
@@ -36,7 +39,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 
 **We assume no warranty and / or recourse for destroyed devices.**
 
-# ## Versions BEFORE 2.x ##
+# ## Versions BEFORE 2.x
 ## Direct connection to the BMS
 #### Standard version
 ![DALY BMS Pinout MQTT-Projekt BC327](https://user-images.githubusercontent.com/17761850/215204367-cbaa7d38-b677-4b70-877a-6d207ccfa304.png)
