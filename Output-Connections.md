@@ -3,6 +3,7 @@ Due to features planned for the future, the pin assignment must unfortunately be
 
 However, this has the advantage that with the new assignment in almost no case a transistor is still needed.
 ![coming soon](https://user-images.githubusercontent.com/17761850/219753244-bfc4ac8f-fee3-458b-b436-9259e6560133.png)
+**For connection diagrams BEFORE v2.0 see [here](https://github.com/softwarecrash/DALY-BMS-to-MQTT/wiki/Output-Connections#-versions-before-2x)**
 ## Direct connection to the BMS
 ### WEMOS D1 Mini
 ![DALY BMS Pinout MQTT-Projekt V2 BMS](https://user-images.githubusercontent.com/17761850/219742647-a18b9523-479f-4ce9-87d7-ce3122342fec.png)
