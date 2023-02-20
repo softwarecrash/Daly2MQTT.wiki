@@ -18,7 +18,7 @@ Pin D6 of the Wemos is for the wake. Please connect according to wiring, **NEVER
 Pin D5 of the Wemos is for the relay. However, this requires a relay with driver module. **NEVER** connect a "naked" relay to the pin!
 
 ### ESP-01
-![DALY BMS Pinout MQTT-Projekt V2 BMS ESP-01](https://user-images.githubusercontent.com/17761850/219744452-0ad7450b-616d-499e-a3c0-e895b73d9805.png)
+![DALY BMS Pinout MQTT-Projekt V2 BMS ESP-01](https://user-images.githubusercontent.com/17761850/220001325-c944ec4a-95ec-4fee-b814-c21b071014e8.png)
 
 **We assume no warranty and / or recourse for destroyed devices.**
 
