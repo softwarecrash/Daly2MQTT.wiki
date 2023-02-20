@@ -6,7 +6,7 @@ However, this has the advantage that with the new assignment in almost no case a
 **For connection diagrams BEFORE v2.0 see [here](https://github.com/softwarecrash/DALY-BMS-to-MQTT/wiki/Output-Connections#-versions-before-2x)**
 ## Direct connection to the BMS
 ### WEMOS D1 Mini
-![DALY BMS Pinout MQTT-Projekt V2 BMS](https://user-images.githubusercontent.com/17761850/219742647-a18b9523-479f-4ce9-87d7-ce3122342fec.png)
+![DALY BMS Pinout MQTT-Projekt V2 BMS](https://user-images.githubusercontent.com/17761850/220006320-2df969cb-0669-4a2d-902f-d1b3883581a4.png)
 
 **If you supply the Wemos externally with power: NEVER use for example 5V output of the battery or similar. ALWAYS use a separate USB power supply (cell phone charger). Otherwise there is a risk that the Wemos will be destroyed!**
 
@@ -24,7 +24,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 
 ## Connection via USB cable from BT dongle
 ### WEMOS D1 Mini
-![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/219742978-f15d3156-5246-4d98-bedb-ae4c50b60ed9.png)
+![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/220006533-026f59b3-e094-4767-8c50-9a7d4333c203.png)
 
 **If you supply the Wemos externally with power: NEVER use for example 5V output of the battery or similar. ALWAYS use a separate USB power supply (cell phone charger). Otherwise there is a risk that the Wemos will be destroyed!**
 
