@@ -31,7 +31,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 **We assume no warranty and / or recourse for destroyed devices.**
 
 ### Optional Features
-Pin D6 of the Wemos is for the wake. Please connect according to wiring, **NEVER** connect the pin directly to the BMS!
+Pin D8 of the Wemos is for the wake. Please connect according to wiring, **NEVER** connect the pin directly to the BMS!
 
 Pin D5 of the Wemos is for the relay. However, this requires a relay with driver module. **NEVER** connect a "naked" relay to the pin!
 
