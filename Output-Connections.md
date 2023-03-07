@@ -24,7 +24,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 
 ## Connection via USB cable from BT dongle
 ### WEMOS D1 Mini
-![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/220006533-026f59b3-e094-4767-8c50-9a7d4333c203.png)
+![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/223388026-f372da43-e6a9-4df9-8126-d92f749173be.png)
 
 **If you supply the Wemos externally with power: NEVER use for example 5V output of the battery or similar. ALWAYS use a separate USB power supply (cell phone charger). Otherwise there is a risk that the Wemos will be destroyed!**
 
@@ -36,7 +36,7 @@ Pin D8 of the Wemos is for the wake. Please connect according to wiring, **NEVER
 Pin D5 of the Wemos is for the relay. However, this requires a relay with driver module. **NEVER** connect a "naked" relay to the pin!
 
 ### ESP-01
-![DALY BMS Pinout MQTT-Projekt V2 USB-ESP-01](https://user-images.githubusercontent.com/17761850/219744888-5f61d580-47a3-47b5-a5c0-21bda38a894c.png)
+![DALY BMS Pinout MQTT-Projekt V2 USB-ESP-01](https://user-images.githubusercontent.com/17761850/223388134-25554f9c-f430-422d-bfbe-1ebe21afc6ce.png)
 
 **We assume no warranty and / or recourse for destroyed devices.**
 
@@ -58,9 +58,9 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 
 ## Connection via USB cable from BT dongle
 ### Standard version
-![DALY BMS Pinout MQTT-Projekt USB-BC327](https://user-images.githubusercontent.com/17761850/215232378-96f70f17-87ef-4e0c-b7ed-9302562fc572.png)
+![DALY BMS Pinout MQTT-Projekt USB-BC327](https://user-images.githubusercontent.com/17761850/223388258-125dd43d-f98f-459a-809a-f5fabbe49c34.png)
 ### Galvanically isolated version
-![DALY BMS Pinout MQTT-Projekt USB-ADUM1201](https://user-images.githubusercontent.com/17761850/215232403-2cb4277d-52ed-490f-84cf-a55634892daf.png)
+![DALY BMS Pinout MQTT-Projekt USB-ADUM1201](https://user-images.githubusercontent.com/17761850/223388318-97e7aa73-fb26-42ed-bace-5bcb1cc6fab1.png)
 
 **If you supply the Wemos externally with power: NEVER use for example 5V output of the battery or similar. ALWAYS use a separate USB power supply (cell phone charger). Otherwise there is a risk that the Wemos will be destroyed!**
 
