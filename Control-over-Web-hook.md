@@ -11,3 +11,5 @@
 `http://DEVICE IP/set?relais=1 set the output relais on`
 
 `http://DEVICE IP/set?relais=0 set the output relais off`
+
+`http://DEVICE IP/set?bmsreset=true reboot the bms`
