@@ -24,7 +24,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 
 ## Connection via USB cable from BT dongle
 ### WEMOS D1 Mini
-![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/223388026-f372da43-e6a9-4df9-8126-d92f749173be.png)
+![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/224975832-7d1b798d-4a87-4635-9a8b-7fc8a8e1cd65.png)
 
 **If you supply the Wemos externally with power: NEVER use for example 5V output of the battery or similar. ALWAYS use a separate USB power supply (cell phone charger). Otherwise there is a risk that the Wemos will be destroyed!**
 
