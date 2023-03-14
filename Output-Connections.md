@@ -1,4 +1,3 @@
-# Versions starting with 2.0 and above
 Due to features planned for the future, the pin assignment must unfortunately be changed. 
 
 However, this has the advantage that with the new assignment in almost no case a transistor is still needed.
