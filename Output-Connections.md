@@ -4,7 +4,7 @@ However, this has the advantage that with the new assignment in almost no case a
 
 **For connection diagrams BEFORE v2.0 see [here](https://github.com/softwarecrash/DALY-BMS-to-MQTT/releases/tag/V1.0.2)**
 # Direct connection to the BMS
-### WEMOS D1 Mini
+## WEMOS D1 Mini
 ![DALY BMS Pinout MQTT-Projekt V2 BMS](https://user-images.githubusercontent.com/17761850/220006320-2df969cb-0669-4a2d-902f-d1b3883581a4.png)
 
 **If you supply the Wemos externally with power: NEVER use for example 5V output of the battery or similar. ALWAYS use a separate USB power supply (cell phone charger). Otherwise there is a risk that the Wemos will be destroyed!**
@@ -16,13 +16,13 @@ Pin D8 of the Wemos is for the wake. Please connect according to wiring, **NEVER
 
 Pin D5 of the Wemos is for the relay. However, this requires a relay with driver module. **NEVER** connect a "naked" relay to the pin!
 
-### ESP-01
+## ESP-01
 ![DALY BMS Pinout MQTT-Projekt V2 BMS ESP-01](https://user-images.githubusercontent.com/17761850/220001325-c944ec4a-95ec-4fee-b814-c21b071014e8.png)
 
 **We assume no warranty and / or recourse for destroyed devices.**
 
 # Connection via USB cable from BT dongle
-### WEMOS D1 Mini
+## WEMOS D1 Mini
 ![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/224975832-7d1b798d-4a87-4635-9a8b-7fc8a8e1cd65.png)
 
 **If you supply the Wemos externally with power: NEVER use for example 5V output of the battery or similar. ALWAYS use a separate USB power supply (cell phone charger). Otherwise there is a risk that the Wemos will be destroyed!**
@@ -34,7 +34,7 @@ Pin D8 of the Wemos is for the wake. Please connect according to wiring, **NEVER
 
 Pin D5 of the Wemos is for the relay. However, this requires a relay with driver module. **NEVER** connect a "naked" relay to the pin!
 
-### ESP-01
+## ESP-01
 ![DALY BMS Pinout MQTT-Projekt V2 USB-ESP-01](https://user-images.githubusercontent.com/17761850/223388134-25554f9c-f430-422d-bfbe-1ebe21afc6ce.png)
 **We assume no warranty and / or recourse for destroyed devices.**
 
