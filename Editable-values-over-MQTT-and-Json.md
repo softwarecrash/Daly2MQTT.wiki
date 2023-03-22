@@ -1,4 +1,4 @@
-##Classic MQTT
+# Classic MQTT
 for manipulating the BMS use the following DataPoints
 
 `/Device_Control/Pack_SOC` you can set the SOC for calibration, the value is float 0.0-100.0
@@ -13,7 +13,7 @@ you can also control the relais on GPIO14 using MQTT if its set to Manual / MQTT
 
 `/Device_Control/Relais` switch the relais, the value is true | false
 
-##Json Style
+# Json Style
 for manipulate the BMS in json style mode send the following json to Topic/Device_Control
 
 
