@@ -17,7 +17,7 @@ you can also control the relais on GPIO14 using MQTT if its set to Manual / MQTT
 for manipulate the BMS in json style mode send the following json to Topic/Device_Control
 
 
-`
+
 {
   "Device": {
 
@@ -38,4 +38,3 @@ for manipulate the BMS in json style mode send the following json to Topic/Devic
   }
 
 }
-`
