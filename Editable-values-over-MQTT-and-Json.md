@@ -20,14 +20,22 @@ for manipulate the BMS in json style mode send the following json to Topic/Devic
 `
 {
   "Device": {
+
     "Relais_Active": <value>,
+
     "Relais_Manual": <value>
+
   },
+
   "Pack": {
+
     "SOC": <value>,
+
     "DischargeFET": <value>,
+
     "ChargeFET": <value>
 
   }
+
 }
 `
