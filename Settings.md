@@ -20,7 +20,7 @@ Work in Progress
 # Output Settings
 | Setting | Description |
 |--------------------------|---|
-| Enable BMS Wakeup Output | Enable the external bms wakeup. Do not connect the BMS Wakeup pin directly! |
+| Enable BMS Wakeup Output | Enable the external bms wakeup. Do not connect the BMS Wakeup pin directly! Used to prevent the BMS to go into sleep/standby mode |
 | Enable Relais Output     | Enable the Relais output  |
 | Invert Relais Output     | Invert the output signal. Needed for some relais-breakout boards that are low-active  |
 | Function                 | The datapoint we should use to do the comparsion  |
