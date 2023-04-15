@@ -41,3 +41,4 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 # Warnings and notes
 
 **A simultaneous connection of the WEMOS/ESP and the BT dongle does NOT work!!! Don't even try it!**
+# 
