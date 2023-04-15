@@ -38,7 +38,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 ![DALY BMS Pinout MQTT-Projekt V2 USB-ESP-01](https://user-images.githubusercontent.com/17761850/223388134-25554f9c-f430-422d-bfbe-1ebe21afc6ce.png)
 **We assume no warranty and / or recourse for destroyed devices.**
 
-# :warning: Warnings and notes
+# Warnings and notes
 
 :warning: **A simultaneous connection of the WEMOS/ESP and the BT dongle does NOT work!!! Don't even try it!** :warning:
 # 
