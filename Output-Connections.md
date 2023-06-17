@@ -42,7 +42,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 
 :warning: **A simultaneous connection of the WEMOS/ESP and the BT dongle does NOT work!!! Don't even try it!** :warning:
 
-:warning: **For a given occasion:** :warning:
+:rotating_light: **For a given occasion:** :rotating_light:
 
 No matter whether you have a self-made board or one of our boards. Never (**never never!**) supply them either via the BMS **externally** with power supply via the Wemos, nor with several BMS connect several Wemos via the same power supply!
 If you connect batteries in parallel, you will build a GND loop. If you connect batteries in series, you short-circuit the batteries (minus of battery 1 is not equal to minus of battery 2, etc.).
