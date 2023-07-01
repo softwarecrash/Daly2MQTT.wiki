@@ -1,0 +1,1 @@
+You can Reset the Data on the Settings, or Press 10 times the reset butten
