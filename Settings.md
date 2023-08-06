@@ -15,6 +15,7 @@ Work in Progress
 | MQTT Password            | MQTT Password, leave empty if not needed  |
 | MQTT Topic               | The topic where we should publish the data to  |
 | MQTT Refresh             | Send-Interval for the MQTT data in seconds  |
+| MQTT Data Trigger        | Path to other MQTT path, when this path is published, the device send instant new Data  |
 | MQTT Json Style          | Send the data json formatted instead of the classic style  |
 
 # Output Settings
