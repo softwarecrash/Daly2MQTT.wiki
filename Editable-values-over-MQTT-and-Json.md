@@ -1,6 +1,6 @@
 for manipulating the BMS use the following DataPoints
 
-# Device Settings
+# for manipulating the BMS use the following DataPoints
 | MQTT Topic | Description | Value |
 |------------|-------------|-------|
 | `<topic>/Device_Control/Pack_SOC` | you can set the SOC for calibration | `0.0-100.0` |
