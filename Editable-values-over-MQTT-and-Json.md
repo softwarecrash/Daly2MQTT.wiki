@@ -1,5 +1,3 @@
-for manipulating the BMS use the following DataPoints
-
 # for manipulating the BMS use the following DataPoints
 | MQTT Topic | Description | Value |
 |------------|-------------|-------|
