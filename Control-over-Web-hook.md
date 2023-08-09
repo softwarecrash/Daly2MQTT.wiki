@@ -30,5 +30,9 @@
 
 `http://DEVICE_IP/set?bmsreset=true`
 
+**Wake BMS**
+
+`http://DEVICE_IP/set?bmswake=true`
+
 for using the api over http/php use this fix
 https://github.com/softwarecrash/DALY-BMS-to-MQTT/issues/83
