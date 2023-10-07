@@ -1,0 +1,1 @@
+Go to the address bar of the browser in WebUI and enter http://webui-ip/set?ha
