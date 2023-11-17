@@ -17,7 +17,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 **We assume no warranty and / or recourse for destroyed devices.**
 
 # Connection via USB cable from BT dongle
-### :warning: WARNING: Daly has launched the new WIFI+BT dongles on the market. These differ completely in the pin assignment from the old BT dongle. Both the pin assignment and the power supply (now 12V instead of the previous 3.3V) are different. If you buy a new BMS that comes with a WIFI+BT dongle, NEVER connect the supplied cable to your circuit board. We are currently working on a solution for this.
+### WARNING: Daly has launched the new WIFI+BT dongles on the market. These differ completely in the pin assignment from the old BT dongle. Both the pin assignment and the power supply (now 12V instead of the previous 3.3V) are different. If you buy a new BMS that comes with a WIFI+BT dongle, NEVER connect the supplied cable to your circuit board. We are currently working on a solution for this.
 
 ## WEMOS D1 Mini
 ![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/224975832-7d1b798d-4a87-4635-9a8b-7fc8a8e1cd65.png)
