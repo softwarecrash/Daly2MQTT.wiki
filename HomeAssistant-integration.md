@@ -99,7 +99,7 @@ https://youtu.be/44vWgvT_wQc
   
 # CHARGE
       
-`    - name: "energypack_pack_power_import"`
+```    - name: "energypack_pack_power_import"`
       `unique_id: energypack_pack_power_import`
       `unit_of_measurement: 'W'`
       `device_class: power`
@@ -112,7 +112,7 @@ https://youtu.be/44vWgvT_wQc
       `availability: "{{`
             `[ states('sensor.energypack_pack_power')`
             `] | map('is_number') | min`
-          `}}"`
+          `}}"```
 
 
 **2. Go to settings, devices, helper and create one for charge and one for discharge**
