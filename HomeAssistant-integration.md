@@ -79,44 +79,44 @@ https://youtu.be/44vWgvT_wQc
 
 # DISCHARGE
 
-template:
-  - sensor:
-    - name: "energypack_pack_power_export"
-      unique_id: energypack_pack_power_export
-      unit_of_measurement: 'W'
-      device_class: power
-      state: >-
-        {% if (states('sensor.energypack_pack_power'))|float(0) < 0 %}
-        {{ (states('sensor.energypack_pack_power'))|float(0) * -1 }}
-        {% else %}
-        {{ 0 }}
-        {% endif %}
-      availability: "{{
-            [ states('sensor.energypack_pack_power')
-            ] | map('is_number') | min
-          }}"
+`template:`
+  `- sensor:`
+    `- name: "energypack_pack_power_export"`
+      `unique_id: energypack_pack_power_export`
+      `unit_of_measurement: 'W'`
+      `device_class: power`
+      `state: >-`
+        `{% if (states('sensor.energypack_pack_power'))|float(0) < 0 %}`
+        `{{ (states('sensor.energypack_pack_power'))|float(0) * -1 }}`
+        `{% else %}`
+        `{{ 0 }}`
+        `{% endif %}`
+      `availability: "{{`
+            `[ states('sensor.energypack_pack_power')`
+            `] | map('is_number') | min`
+          `}}"`
 
   
 # CHARGE
       
-    - name: "energypack_pack_power_import"
-      unique_id: energypack_pack_power_import
-      unit_of_measurement: 'W'
-      device_class: power
-      state: >-
-          {% if (states('sensor.energypack_pack_power'))|float(0) > 0 %}
-            {{ states('sensor.energypack_pack_power')|float(0) }}
-          {% else %}
-            {{ 0 }}
-          {% endif %}
-      availability: "{{
-            [ states('sensor.energypack_pack_power')
-            ] | map('is_number') | min
-          }}"
+`    - name: "energypack_pack_power_import"`
+      `unique_id: energypack_pack_power_import`
+      `unit_of_measurement: 'W'`
+      `device_class: power`
+      `state: >-`
+          `{% if (states('sensor.energypack_pack_power'))|float(0) > 0 %}`
+            `{{ states('sensor.energypack_pack_power')|float(0) }}`
+          `{% else %}`
+            `{{ 0 }}`
+          `{% endif %}`
+      `availability: "{{`
+            `[ states('sensor.energypack_pack_power')`
+            `] | map('is_number') | min`
+          `}}"`
 
 
 **2. Go to settings, devices, helper and create one for charge and one for discharge**
-![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/098eb164-f1a4-4bf2-b31e-d9089e4f003a)
+![285601843-098eb164-f1a4-4bf2-b31e-d9089e4f003a](https://github.com/softwarecrash/Daly2MQTT/assets/44615614/147fabdd-3240-456b-87b3-4249bf0c6555)
 
 **The sensors created by the helpers are only created when power has flowed in the respective direction. Once both are created you can add them to the energy dashboard as a battery**
 
