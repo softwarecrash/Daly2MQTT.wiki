@@ -79,22 +79,22 @@ https://youtu.be/44vWgvT_wQc
 
 # DISCHARGE
 
-`template:`
-  `- sensor:`
-    `- name: "energypack_pack_power_export"`
-      `unique_id: energypack_pack_power_export`
-      `unit_of_measurement: 'W'`
-      `device_class: power`
-      `state: >-`
-        `{% if (states('sensor.energypack_pack_power'))|float(0) < 0 %}`
-        `{{ (states('sensor.energypack_pack_power'))|float(0) * -1 }}`
-        `{% else %}`
-        `{{ 0 }}`
-        `{% endif %}`
-      `availability: "{{`
-            `[ states('sensor.energypack_pack_power')`
-            `] | map('is_number') | min`
-          `}}"`
+template:
+  - sensor:
+    - name: "energypack_pack_power_export"
+      unique_id: energypack_pack_power_export
+      unit_of_measurement: 'W'
+      device_class: power
+      state: >-
+        {% if (states('sensor.energypack_pack_power'))|float(0) < 0 %}
+        {{ (states('sensor.energypack_pack_power'))|float(0) * -1 }}
+        {% else %}
+        {{ 0 }}
+        {% endif %}
+      availability: "{{
+            [ states('sensor.energypack_pack_power')
+            ] | map('is_number') | min
+          }}"
 
   
 # CHARGE
