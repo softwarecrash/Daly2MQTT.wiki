@@ -99,20 +99,20 @@ https://youtu.be/44vWgvT_wQc
   
 # CHARGE
       
-```    - name: "energypack_pack_power_import"`
-      `unique_id: energypack_pack_power_import`
-      `unit_of_measurement: 'W'`
-      `device_class: power`
-      `state: >-`
-          `{% if (states('sensor.energypack_pack_power'))|float(0) > 0 %}`
-            `{{ states('sensor.energypack_pack_power')|float(0) }}`
-          `{% else %}`
-            `{{ 0 }}`
-          `{% endif %}`
-      `availability: "{{`
-            `[ states('sensor.energypack_pack_power')`
-            `] | map('is_number') | min`
-          `}}"```
+    - name: "energypack_pack_power_import"
+      unique_id: energypack_pack_power_import
+      unit_of_measurement: 'W'
+      device_class: power
+      state: >-
+          {% if (states('sensor.energypack_pack_power'))|float(0) > 0 %}
+            {{ states('sensor.energypack_pack_power')|float(0) }}
+          {% else %}
+            {{ 0 }}
+          {% endif %}
+      availability: "{{
+            [ states('sensor.energypack_pack_power')
+            ] | map('is_number') | min
+          }}"
 
 
 **2. Go to settings, devices, helper and create one for charge and one for discharge**
