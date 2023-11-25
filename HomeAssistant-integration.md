@@ -80,8 +80,8 @@ The integration of Daly2MQTT in HomeAssistant has changed fundamentally. SoftWar
 
 # DISCHARGE
 
+```
 template:
-
   - sensor:
     - name: "energypack_pack_power_export"
       unique_id: energypack_pack_power_export
@@ -97,6 +97,7 @@ template:
             [ states('sensor.energypack_pack_power')
             ] | map('is_number') | min
           }}"
+```
 
   
 # CHARGE
