@@ -100,8 +100,8 @@ template:
 
   
 # CHARGE
-      
-    - name: "energypack_pack_power_import"
+
+`- name: "energypack_pack_power_import"
       unique_id: energypack_pack_power_import
       unit_of_measurement: 'W'
       device_class: power
@@ -115,7 +115,9 @@ template:
             [ states('sensor.energypack_pack_power')
             ] | map('is_number') | min
           }}"
-
+`
+ 
+    
 
 **2. Go to settings, devices, helper and create one for charge and one for discharge**
 ![285601843-098eb164-f1a4-4bf2-b31e-d9089e4f003a](https://github.com/softwarecrash/Daly2MQTT/assets/44615614/147fabdd-3240-456b-87b3-4249bf0c6555)
