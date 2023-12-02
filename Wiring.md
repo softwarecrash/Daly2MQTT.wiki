@@ -21,7 +21,7 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 ## WEMOS D1 Mini
 :warning: **WARNING: Daly has launched the new WIFI+BT dongles on the market. These differ completely in the pin assignment from the old BT dongle. Both the pin assignment and the power supply (now 12V instead of the previous 3.3V) are different. If you buy a new BMS that comes with a WIFI+BT dongle, NEVER connect the supplied cable to your circuit board. We are currently working on a solution for this.**
 
-![DALY BMS Pinout MQTT-Projekt V2 USB](https://user-images.githubusercontent.com/17761850/224975832-7d1b798d-4a87-4635-9a8b-7fc8a8e1cd65.png)
+:rotating_light: _This graphic has been removed for security reasons. It is no longer compatible with the new WIFI+BT dongles from Daly and would cause hardware damage._
 
 **If you supply the Wemos externally with power: NEVER use for example 5V output of the battery or similar. ALWAYS use a separate USB power supply (cell phone charger). Otherwise there is a risk that the Wemos will be destroyed!**
 
@@ -35,7 +35,8 @@ Pin D5 of the Wemos is for the relay. However, this requires a relay with driver
 ## ESP-01
 :warning: **WARNING: Daly has launched the new WIFI+BT dongles on the market. These differ completely in the pin assignment from the old BT dongle. Both the pin assignment and the power supply (now 12V instead of the previous 3.3V) are different. If you buy a new BMS that comes with a WIFI+BT dongle, NEVER connect the supplied cable to your circuit board. We are currently working on a solution for this.**
 
-![DALY BMS Pinout MQTT-Projekt V2 USB-ESP-01](https://user-images.githubusercontent.com/17761850/223388134-25554f9c-f430-422d-bfbe-1ebe21afc6ce.png)
+:rotating_light: _This graphic has been removed for security reasons. It is no longer compatible with the new WIFI+BT dongles from Daly and would cause hardware damage._
+
 **We assume no warranty and / or recourse for destroyed devices.**
 
 # Warnings and notes
