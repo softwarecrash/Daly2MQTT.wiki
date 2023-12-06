@@ -1,3 +1,5 @@
+**coming soon**
+
 **Daly2MQTT also supports the connection of DS18B20 temperature sensors.**
 
 # Wiring
