@@ -1,8 +1,8 @@
-**From firmware version 2.10.2, Daly2MQTT also supports the connection of DS18B20 temperature sensors.**
+**Daly2MQTT also supports the connection of DS18B20 temperature sensors.**
 
 # Wiring
 
-![image](https://github.com/softwarecrash/Daly2MQTT/assets/17761850/d01ef724-7e29-4d0c-973c-2ad88a93d9f6)
+![image](https://github.com/softwarecrash/Daly2MQTT/assets/17761850/ea136ad2-6e89-4ca1-a9e7-5a2177adaf47)
 
 
 # Definition of the sensors
