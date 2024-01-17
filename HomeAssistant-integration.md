@@ -87,6 +87,7 @@ template:
       unique_id: energypack_pack_power_export
       unit_of_measurement: 'W'
       device_class: power
+      state_class: measurement
       state: >-
         {% if (states('sensor.energypack_pack_power'))|float(0) < 0 %}
         {{ (states('sensor.energypack_pack_power'))|float(0) * -1 }}
@@ -107,6 +108,7 @@ template:
       unique_id: energypack_pack_power_import
       unit_of_measurement: 'W'
       device_class: power
+      state_class: measurement
       state: >-
           {% if (states('sensor.energypack_pack_power'))|float(0) > 0 %}
             {{ states('sensor.energypack_pack_power')|float(0) }}
