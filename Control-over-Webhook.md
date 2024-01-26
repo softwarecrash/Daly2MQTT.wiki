@@ -11,4 +11,6 @@
 | `http://<DEVICE_IP>/set?bmsreset=1` | Reboot BMS |
 | `http://<DEVICE_IP>/set?bmswake=1` | Wake BMS |
 
+when using username and password for protect the webUi use `http://<USER>:<PASSWORD>@<DEVICE_IP>/set...`
+
 for using the api over http/php use [this](https://github.com/softwarecrash/DALY-BMS-to-MQTT/issues/83) fix
