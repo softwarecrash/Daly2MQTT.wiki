@@ -5,4 +5,4 @@
 | `<topic>/Device_Control/Pack_DischargeFET` | switch the Discharge FET | `true`  `false` |
 | `<topic>/Device_Control/Pack_ChargeFET` | switch the Charge FET | `true`  `false` |
 | `<topic>/Device_Control/Wake_BMS` | Wake the BMS remote | `true` |
-| `<topic>/Device_Control/Relais` | switch the relais on GPIO14 if its set to Manual | `true`  `false` |
+| `<topic>/Device_Control/Pack_Relais` | switch the relais on GPIO14 if its set to Manual | `true`  `false` |
