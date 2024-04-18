@@ -1,4 +1,4 @@
-#Control the BMS over webhooks
+**Control the BMS over webhooks**
 | URL | Description |
 |-----|-------------|
 | `http://<DEVICE_IP>/set?dischargefet=1` | Switch discharge fet on |
