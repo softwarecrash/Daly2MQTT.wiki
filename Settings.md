@@ -24,6 +24,7 @@ Work in Progress
 | Enable BMS Wakeup Output | Enable the external bms wakeup. Do not connect the BMS Wakeup pin directly! Used to prevent the BMS to go into sleep/standby mode |
 | Enable Relais Output     | Enable the Relais output  |
 | Invert Relais Output     | Invert the output signal. Needed for some relais-breakout boards that are low-active  |
+| Enable Relais Failsave   | Enable the Relais Failsave mode, when  the BMS disconnect or sleep the relais will switch state  |
 | Function                 | The datapoint we should use to do the comparsion  |
 | Comparsion               | What kind of comparsion should be done  |
 | Value                    | The value we should compare to  |
